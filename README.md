@@ -1,78 +1,49 @@
 # Hi, I'm Neha 👋
 
-🎓 Final year **Computer Engineering** student at Kathmandu Engineering College, Tribhuvan University
-🔬 Interested in **Machine Learning**, **Data Science**, and **Software Development**
-🌱 Currently working through the *Python for Everybody* Specialization on Coursera
-📍 Based in Kathmandu, Nepal
+I've always been drawn to computers and technology — which is probably
+why I ended up in Computer Engineering. Final year at Kathmandu Engineering
+College, and I'm into all of it honestly — ML, building software, design,
+figuring out how things work. Still learning, always building.
 
----
-
-## 💡 About Me
-
-I'm a final-year engineering student who enjoys building practical projects and learning by doing. Lately, I've been focusing on machine learning and data-related work, and I'm especially interested in using tech to solve real-world problems.
-
-I like keeping things simple, writing clean code, and improving step by step.
+📍 Kathmandu, Nepal
 
 ---
 
 ## 🚀 Projects
 
-### 🍱 Food Adulteration Health Risk Detection using ML
+### 🍱 [Food Adulteration Health Risk Detection using ML](https://github.com/Nehu2021/Food_Adulteration_Health_Risk_using_ML)
+- Built a machine learning model to classify health risks caused by food adulteration
+- Worked with data preprocessing, feature selection, and model training using Scikit-learn
+- Implemented using Python, Pandas, and Jupyter Notebook
+- Received a project completion certificate
 
-🔗 https://github.com/Nehu2021/Food_Adulteration_Health_Risk_using_ML
-
-* Built a machine learning model to classify health risks caused by food adulteration
-* Worked with data preprocessing, feature selection, and model training using Scikit-learn
-* Implemented using Python, Pandas, and Jupyter Notebook
-* Received a project completion certificate
-
----
-
-### 🎬 Movie Ticket Booking System
-
-🔗 https://github.com/Nehu2021/Neha1
-
-* Developed a console-based ticket booking system using C++
-* Applied object-oriented programming concepts and file handling
-* Implemented seat selection and basic booking management
+### 🎬 [Movie Ticket Booking System](https://github.com/Nehu2021/Neha1)
+- Developed a console-based ticket booking system using C++
+- Applied object-oriented programming concepts and file handling
+- Implemented seat selection and basic booking management
 
 ---
 
 ## 🛠️ Tech Stack
-
-Python · C++ · Pandas · Scikit-learn · Jupyter Notebook · Git
+Python · C++ · Pandas · Scikit-learn · Jupyter Notebook · Git · Photoshop · Illustrator · Flutter
 
 ---
 
 ## 📜 Certifications
-
-* 🏆 Food Adulteration Health Risk Detection — Project Certificate (2024)
-* 📘 Python for Everybody — Coursera / University of Michigan *(In Progress)*
-
-  * ✅ Programming for Everybody — Completed
-  * 🔄 Python Data Structures — Ongoing
+- 🏆 Food Adulteration Health Risk Detection — Project Certificate (2024)
+- 🎨 Graphics Designing — Broadway Infosys
+- 📘 Python for Everybody — Coursera / University of Michigan *(In Progress)*
+  - ✅ Programming for Everybody — Completed
+  - 🔄 Python Data Structures — Ongoing
 
 ---
 
 ## 🎯 Goals
-
-* Looking for opportunities in **Machine Learning / Data Science**
-* Open to internships and beginner-friendly projects
-* Currently focused on improving Python and data handling skills
-
----
-
-## 📊 GitHub Stats
-
-![Neha's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nehu2021\&show_icons=true\&hide_border=true)
+- Looking for opportunities in Machine Learning / Data Science
+- Open to internships and beginner-friendly projects
+- Currently improving Python and data handling skills
 
 ---
 
 ## 📫 Connect with Me
-
-LinkedIn: https://www.linkedin.com/in/neha-khatri-1a5917335/
-GitHub: https://github.com/Nehu2021
-
----
-
-*"Learning every day, one commit at a time."* 🚀
+[LinkedIn](https://www.linkedin.com/in/neha-khatri-1a5917335/) · [GitHub](https://github.com/Nehu2021)
