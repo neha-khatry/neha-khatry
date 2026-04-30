@@ -1,9 +1,10 @@
 # Hi, I'm Neha 👋
 
-I've always been drawn to computers and technology — which is probably
-why I ended up in Computer Engineering. Final year at Kathmandu Engineering
-College, and I'm into all of it honestly — ML, building software, design,
-figuring out how things work. Still learning, always building.
+Computer Engineering student from Kathmandu Engineering College, TU. 
+I enjoy building mobile applications and working with machine learning — 
+particularly training models and seeing them solve real problems.
+Currently deepening my Python and ML foundations and open to 
+internship opportunities.
 
 📍 Kathmandu, Nepal
 
@@ -11,39 +12,62 @@ figuring out how things work. Still learning, always building.
 
 ## 🚀 Projects
 
-### 🍱 [Food Adulteration Health Risk Detection using ML](https://github.com/Nehu2021/Food_Adulteration_Health_Risk_using_ML)
-- Built a machine learning model to classify health risks caused by food adulteration
-- Worked with data preprocessing, feature selection, and model training using Scikit-learn
-- Implemented using Python, Pandas, and Jupyter Notebook
-- Received a project completion certificate
+### 🛡️ Aawaj: Smart Safety App *(Major Project)*
+Personal safety Android app with AI-powered emergency detection.
+- Trained SVM-based scream detection model — 90% accuracy, AUC 0.948
+- Built mental health chatbot classifying 14 emotional intents — 81.43% accuracy
+- Built phrase detection for English + Romanized Nepali — 82.93% accuracy
+- Integrated all ML models with Django REST backend and Flutter frontend
+- **Stack:** Flutter, Django, PostgreSQL, Firebase, Python, Scikit-learn
 
-### 🎬 [Movie Ticket Booking System](https://github.com/Nehu2021/Neha1)
-- Developed a console-based ticket booking system using C++
-- Applied object-oriented programming concepts and file handling
-- Implemented seat selection and basic booking management
+### 💰 Piggu: CashCare App *(Minor Project)*
+Personal finance management app built for Nepal.
+- SMS parsing for automatic transaction tracking from eSewa, Khalti, banks
+- OCR-based receipt scanning using Tesseract
+- XGBoost spending prediction with personalized recommendations
+- **Stack:** Flutter, Django, PostgreSQL, Firebase, Python, XGBoost
+
+### 🍱 Food Adulteration Health Risk Detection
+- ML model to classify health risks caused by food adulteration
+- Data preprocessing, feature selection, and model training
+- **Stack:** Python, Pandas, Scikit-learn, Jupyter Notebook
+
+### 🎬 Movie Ticket Booking System
+- Console-based ticket booking system using OOP concepts
+- Seat selection and basic booking management
+- **Stack:** C++
 
 ---
 
 ## 🛠️ Tech Stack
-Python · C++ · Pandas · Scikit-learn · Jupyter Notebook · Git · Photoshop · Illustrator · Flutter
+
+**Mobile & Backend**
+Flutter · Dart · Django · Python · REST APIs
+
+**Machine Learning**
+Scikit-learn · XGBoost · TF-IDF · SVM · MFCC · Librosa · Pandas
+
+**Databases**
+PostgreSQL · Firebase
+
+**Tools**
+Git · GitHub · Android Studio · VS Code · Jupyter Notebook
 
 ---
 
 ## 📜 Certifications
-- 🏆 Food Adulteration Health Risk Detection — Project Certificate (2024)
-- 🎨 Graphics Designing — Broadway Infosys
-- 📘 Python for Everybody — Coursera / University of Michigan *(In Progress)*
-  - ✅ Programming for Everybody — Completed
-  - 🔄 Python Data Structures — Ongoing
+- 📘 Programming for Everybody — University of Michigan / Coursera ✅
+- 📘 Python Data Structures — University of Michigan / Coursera *(In Progress)*
 
 ---
 
-## 🎯 Goals
-- Looking for opportunities in Machine Learning / Data Science
-- Open to internships and beginner-friendly projects
-- Currently improving Python and data handling skills
+## 🎯 Currently
+- 📚 Completing Python for Everybody specialization on Coursera
+- 🔍 Open to internship opportunities in ML and mobile development
+- 🛠️ Building small independent ML projects to strengthen foundations
 
 ---
 
 ## 📫 Connect with Me
-[LinkedIn](https://www.linkedin.com/in/neha-khatri-1a5917335/) · [GitHub](https://github.com/Nehu2021)
+[LinkedIn](https://www.linkedin.com/in/neha-k-1a5917335) · 
+[GitHub](https://github.com/Nehu2021)
