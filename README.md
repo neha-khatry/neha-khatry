@@ -1,8 +1,7 @@
 # Hi, I'm Neha 👋
 
 Computer Engineering student from Kathmandu Engineering College, TU. 
-I enjoy building mobile applications and working with machine learning — 
-particularly training models and seeing them solve real problems.
+I enjoy building mobile applications and working with machine learning, particularly training models and seeing them solve real problems.
 Currently deepening my Python and ML foundations and open to 
 internship opportunities.
 
