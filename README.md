@@ -63,8 +63,8 @@ Git · GitHub · Android Studio · VS Code · Jupyter Notebook
 
 ## 🎯 Currently
 - 📚 Completing Python for Everybody specialization on Coursera
-- 🔍 Open to internship opportunities in ML and mobile development
-- 🛠️ Building small independent ML projects to strengthen foundations
+- 🔍 Open to internship opportunities in Flutter development and ML
+- 🛠️ Strengthening ML foundations through independent projects and courses
 
 ---
 
