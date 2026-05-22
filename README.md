@@ -16,7 +16,7 @@ Personal safety Android app with AI-powered emergency detection.
 - Built phrase detection for English + Romanized Nepali — 82.93% accuracy
 - Integrated all ML models with Django REST backend and Flutter frontend
 - **Stack:** Flutter, Django, PostgreSQL, Firebase, Python, Scikit-learn
-- 🔗 [GitHub](https://github.com/Nehu2021/aawaj_smart_safety_app)
+- 🔗 [GitHub](https://github.com/neha-khatry/aawaj_smart_safety_app)
 
 ### 💰 Piggu: CashCare App *(Minor Project)*
 Personal finance management app built for Nepal.
@@ -24,7 +24,7 @@ Personal finance management app built for Nepal.
 - OCR-based receipt scanning using Tesseract
 - XGBoost spending prediction with personalized recommendations
 - **Stack:** Flutter, Django, PostgreSQL, Firebase, Python, XGBoost
-- 🔗 [GitHub](https://github.com/Nehu2021/Piggu-CashCare)
+- 🔗 [GitHub](https://github.com/neha-khatry/Piggu-CashCare) *(Private — coming soon)*
 
 ### ❤️ Heart Disease Prediction
 ML pipeline to predict heart disease using clinical patient data.
@@ -32,20 +32,20 @@ ML pipeline to predict heart disease using clinical patient data.
 - Best model: Random Forest — 83.6% accuracy, 0.91 ROC-AUC
 - Applied GridSearchCV hyperparameter tuning across 540 combinations
 - **Stack:** Python, Scikit-learn, XGBoost, Jupyter Notebook
-- 🔗 [GitHub](https://github.com/Nehu2021/heart-disease-prediction)
+- 🔗 [GitHub](https://github.com/neha-khatry/heart-disease-prediction)
 
 ### 🍱 Food Adulteration Health Risk Detection
 ML model to classify health risks caused by food adulteration, with an interactive web app.
 - Data preprocessing, feature selection, and Gradient Boosting model training
 - Built a Streamlit web app for real-time risk prediction
 - **Stack:** Python, Pandas, Scikit-learn, Streamlit, Jupyter Notebook
-- 🔗 [GitHub](https://github.com/Nehu2021/Food_Adulteration_Health_Risk_using_ML)
+- 🔗 [GitHub](https://github.com/neha-khatry/Food_Adulteration_Health_Risk_using_ML)
 
 ### 🎬 Movie Ticket Booking System
 Console-based ticket booking system using OOP concepts.
 - Seat selection and basic booking management
 - **Stack:** C++
-- 🔗 [GitHub](https://github.com/Nehu2021/Movie_Ticket_Booking_System)
+- 🔗 [GitHub](https://github.com/neha-khatry/Movie_Ticket_Booking_System)
 
 ---
 
@@ -81,4 +81,4 @@ Git · GitHub · Android Studio · VS Code · Jupyter Notebook
 ---
 
 ## 📫 Connect with Me
-[LinkedIn](https://www.linkedin.com/in/neha-k-1a5917335) · [GitHub](https://github.com/Nehu2021)
+[LinkedIn](https://www.linkedin.com/in/neha-k-1a5917335) · [GitHub](https://github.com/neha-khatry)
