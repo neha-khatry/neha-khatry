@@ -24,7 +24,7 @@ Personal finance management app built for Nepal.
 - OCR-based receipt scanning using Tesseract
 - XGBoost spending prediction with personalized recommendations
 - **Stack:** Flutter, Django, PostgreSQL, Firebase, Python, XGBoost
-- 🔗 [GitHub](https://github.com/neha-khatry/Piggu-CashCare) *(Private — coming soon)*
+- 🔗 [GitHub](https://github.com/neha-khatry/Piggu-CashCare) 
 
 ### ❤️ Heart Disease Prediction
 ML pipeline to predict heart disease using clinical patient data.
